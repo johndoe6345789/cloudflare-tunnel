@@ -17,5 +17,6 @@ docker run \
   -d \
   --name captain-cloudflare-tunnel \
   --network captain-overlay-network \
+  --restart unless-stopped \
   cloudflare/cloudflared:latest tunnel --no-autoupdate run \
   --token "${CLOUDFLARE_TUNNEL_TOKEN}"
